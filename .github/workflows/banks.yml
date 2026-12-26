@@ -26,6 +26,6 @@ jobs:
               with zipfile.ZipFile(p) as z:
                   assert z.testzip() is None and item['folder']+'/'+item['entry'] in z.namelist()
           PY
-          gh release create "$GITHUB_REF_NAME" ./*.zip --verify-tag --title "Crawfish SoundFonts $GITHUB_REF_NAME" --notes "Download one ZIP per bank. Extract before loading the SF2. Credits and licenses are included."
+          gh release create "$GITHUB_REF_NAME" ./*.zip --verify-tag --title "Crawfish SoundFonts $GITHUB_REF_NAME" --notes "Download one ZIP per bank. Extract before loading the SF2. Original bank metadata is preserved. See the included notices where available."
         env:
           GH_TOKEN: ${{ github.token }}

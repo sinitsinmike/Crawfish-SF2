@@ -25,5 +25,68 @@
     "asset": "banks-v1.0.0/fluidr3_gm.zip",
     "size": 131389527,
     "sha256": "5ed2a3b483b8762daff24295e42ceb1b65ae2dfa06b45c38f6b9e3259b7bdaaf"
+  },
+  {
+    "name": "Myshor GS XG 3.4",
+    "icon": "sf2",
+    "folder": "Myshor-GS-XG-3.4",
+    "entry": "Myshor GS XG 3.4.sf2",
+    "asset": "banks-v1.1.0/Myshor-GS-XG-3.4.zip",
+    "size": 64057478,
+    "sha256": "4d60fcea4d8ca243b8169a52597c9cc7ff3817f09a074bbf24e6307dc2dfca12"
+  },
+  {
+    "name": "XG Sound Set",
+    "icon": "sf2",
+    "folder": "XG_Sound_Set",
+    "entry": "XG_Sound_Set.sf2",
+    "asset": "banks-v1.1.0/XG_Sound_Set.zip",
+    "size": 2295363,
+    "sha256": "0ff8de2ae249a9c11431f46a761db22e5586604155b742eff802c102ba0cbf51"
+  },
+  {
+    "name": "Yamaha XG 3.68 MB",
+    "icon": "sf2",
+    "folder": "Yamaha-XG-Sound-Set",
+    "entry": "Yamaha XG Sound Set.sf2",
+    "asset": "banks-v1.1.0/Yamaha-XG-Sound-Set.zip",
+    "size": 2035979,
+    "sha256": "de1a0d8eaa59430ee02a6c84125d36e421073132a731bd870ac54d026a353d9c"
+  },
+  {
+    "name": "Yamaha XG 6.18 MB",
+    "icon": "sf2",
+    "folder": "Yamaha_XG_Soundset",
+    "entry": "Yamaha_XG_Soundset.sf2",
+    "asset": "banks-v1.1.0/Yamaha_XG_Soundset.zip",
+    "size": 4432238,
+    "sha256": "2e5d5e34220cc86def2bc375aa3e2b921a3c4e4307f5a17171014f42d7c6bb7c"
+  },
+  {
+    "name": "Weeds GM 3",
+    "icon": "sf2",
+    "folder": "weedsgm3",
+    "entry": "weedsgm3.sf2",
+    "asset": "banks-v1.1.0/weedsgm3.zip",
+    "size": 49107163,
+    "sha256": "f984f2f61fb9a18658f52ef450476d342944a7a383d7c05cdef2be55708cfe18"
+  },
+  {
+    "name": "Weeds GM 4 Update",
+    "icon": "sf2",
+    "folder": "weedsgm4_update",
+    "entry": "weedsgm4_update.sf2",
+    "asset": "banks-v1.1.0/weedsgm4_update.zip",
+    "size": 12342666,
+    "sha256": "dcf011a406ca29fb96de4b1d39fbca9cc3b033a34b9398a976c136e7a6f0fda4"
+  },
+  {
+    "name": "Merlin Vienna",
+    "icon": "sf2",
+    "folder": "merlin_vienna",
+    "entry": "merlin_vienna.sf2",
+    "asset": "banks-v1.1.0/merlin_vienna.zip",
+    "size": 87610760,
+    "sha256": "6843e37b78a3b1ae16992042510dcb727a27a4478e4013b48dd964326698d31a"
   }
 ]
