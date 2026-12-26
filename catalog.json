@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Colombo BassMIDI",
+    "icon": "sf2",
+    "folder": "ColomboGMGS2_BM",
+    "entry": "ColomboGMGS2_BM.sf2",
+    "asset": "banks-v1.0.0/ColomboGMGS2_BM.zip",
+    "size": 232462988,
+    "sha256": "fd3072a0d98f6f7a6363b4a3a4e5ff52411f2194071ea78c7722a32fda79c88f"
+  },
+  {
+    "name": "Colombo Vanilla",
+    "icon": "sf2",
+    "folder": "ColomboGMGS2_Vanilla",
+    "entry": "ColomboGMGS2_Vanilla.sf2",
+    "asset": "banks-v1.0.0/ColomboGMGS2_Vanilla.zip",
+    "size": 233649184,
+    "sha256": "86dab593e5279f6c06da5d57ac3dcc8e4af41bf044778967af176c3694405ddf"
+  },
+  {
+    "name": "FluidR3 GM",
+    "icon": "sf2",
+    "folder": "fluidr3_gm",
+    "entry": "fluidr3_gm.sf2",
+    "asset": "banks-v1.0.0/fluidr3_gm.zip",
+    "size": 131389527,
+    "sha256": "5ed2a3b483b8762daff24295e42ceb1b65ae2dfa06b45c38f6b9e3259b7bdaaf"
+  }
+]

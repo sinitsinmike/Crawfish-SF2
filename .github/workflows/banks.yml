@@ -1,0 +1,31 @@
+name: Publish SoundFonts
+on:
+  push:
+    tags: ['banks-v*']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,hashlib,zipfile,os
+          for item in json.loads(Path("catalog.json").read_text()):
+              tag,name=item["asset"].split("/")
+              if tag!=os.environ['GITHUB_REF_NAME']: continue
+              p=Path(name)
+              with p.open("wb") as f:
+                  for part in sorted((Path('SF2/Banks')/item['folder']).glob('part-*')):
+                      f.write(part.read_bytes())
+              assert p.stat().st_size==item['size'] and hashlib.sha256(p.read_bytes()).hexdigest()==item['sha256']
+              with zipfile.ZipFile(p) as z:
+                  assert z.testzip() is None and item['folder']+'/'+item['entry'] in z.namelist()
+          PY
+          gh release create "$GITHUB_REF_NAME" ./*.zip --verify-tag --title "Crawfish SoundFonts $GITHUB_REF_NAME" --notes "Download one ZIP per bank. Extract before loading the SF2. Credits and licenses are included."
+        env:
+          GH_TOKEN: ${{ github.token }}
